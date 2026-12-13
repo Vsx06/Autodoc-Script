@@ -22,6 +22,10 @@
 // @version      5.18
 // @description  Collapses budget brands & overpriced items (✖), highlights OEM brands (✔), and adds a compact Amazon search button
 // @description:pl Zwija budżetówki i za drogie części (✖), wyróżnia producentów OEM (✔) oraz dodaje przycisk wyszukiwania na Amazon
+// @description:de Marken- & Preisfilter (✖ / ✔) + Amazon-Preis
+// @description:fr Filtre marques et prix (✖ / ✔) + Prix Amazon
+// @description:es Filtro de marcas y precio (✖ / ✔) + Precio Amazon
+// @description:it Filtro marche e prezzo (✖ / ✔) + Prezzo Amazon
 // @run-at       document-idle
 // ==/UserScript==
 (function () {
